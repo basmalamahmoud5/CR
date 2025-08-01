@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>store management system</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
+  <!-- ------=======google font=======--------- -->
+  
+  <!-- ------=======font awesome=======--------- -->
+  <link rel="stylesheet" href="css/all.min.css">
+
+  <!-- ------=======boot strap=======--------- -->
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <!-- ------=======main styling=======--------- -->
+  <link rel="stylesheet" href="css/css.css">
+</head>
+
+<body>
+  <h1 class="text center" id="demo"></h1>  
+<div  class="w-75 mx-auto p-5 m-5 shadow product-form">
+  <h2 class="text-center text-uppercase">crud system</h2>
+  <div class="alert formAlert alert-danger m-0 p-0 d-none">
+    <p class="m-0 p-1">form not valid</p>
+  </div>
+  <div class="form-floating mb-3">
+    <input type="text" class="form-control border-0 border-bottom border-black rounded-0 " id="productName" placeholder="productName">
+    <div class="alert alert-danger m-0 p-0 d-none">
+      <p class="m-0 p-1">product name must start capital letter then......</p>
+    </div>
+    <label for="productName">productName</label>
+  </div>
+  <div class="form-floating mb-3">
+    <input type="text" class="form-control border-0 border-bottom border-black rounded-0" id="productPrice" placeholder="productPrice ">
+    <div class="alert alert-danger m-0 p-0 d-none">
+      <p class="m-0 p-1">product Price must start capital letter then......</p>
+    </div>
+    <label for="productPrice ">productPrice </label>
+  </div>
+  <div class="form-floating mb-3">
+    <input type="text" list="catlist" class="form-control border-0 border-bottom border-black rounded-0" id="productCategroy" placeholder="productCategroy">
+    <label for="productCategroy">productCategroy</label>
+    <datalist id="catlist">
+      <option value="TVS">
+      <option value="TVS">
+      <option value="Laptops">
+      <option value="Mobiles">
+    </datalist>
+  </div>
+  <div class="form-floating mb-3">
+    <input type="file" class="form-control border-0 border-bottom border-black rounded-0" id="productImg" placeholder="productImg">
+    <label for="productImg">productImg</label>
+  </div>
+  <div class="form-floating mb-3">
+    <textarea  class="form-control border-0 border-bottom border-black rounded-0" id="productDesc" placeholder="productDesc"></textarea>
+    <label for="productDesc">productDesc</label>
+  </div>
+ <button id="addBtn" onclick="addProduct()" class="btn btn-primary ms-auto d-block ">Add Product</button>
+ <button id="upDateBtn" class="btn btn-primary ms-auto  d-none ">up date</button>
+  
+</div>
+
+<input id="searchInput" type="text" oninput="searchProductByName();" class="w-25 mx-auto mb-5 d-block"  placeholder="search by product Name......." >
+
+
+<div class="table-responsive w-75 mx-auto">
+  <table class="table text-center align-middle">
+    <thead> 
+      <tr>
+      <th>Id</th>
+      <th>Name</th>
+      <th>Price</th>
+      <th>Categrog</th>
+      <th>Img</th>
+      <th>Desc</th>
+      <th>Action</th>
+
+    </tr>
+  </thead>
+    <tbody id="tbody">
+      
+    </tbody>
+  </table>
+</div>
+
+
+
+
+
+
+    
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
